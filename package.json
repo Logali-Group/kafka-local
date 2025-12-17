@@ -1,0 +1,25 @@
+{
+  "name": "kafka-local",
+  "version": "1.0.0",
+  "description": "Kafka with Cloud Application Programming Model",
+  "repository": "",
+  "type": "module",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@sap/cds": "^9.4.4",
+    "express": "^4.21.2",
+    "kafkajs": "^2.2.4"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@cap-js/cds-types": "^0.13.0",
+    "@cap-js/sqlite": "^2",
+    "dotenv": "^17.2.3"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  }
+}
